@@ -1,7 +1,7 @@
 ---
 title: "Freifunk Vogtland Router Firmware installieren"
 date: 2018-08-04
-lastmod: 2018-08-25
+lastmod: 2026-12-30
 ---
 
 **Achtung: Diese Anleitung nur nutzen, wenn du den Router im Vogtland betreiben möchtest!**
@@ -16,7 +16,7 @@ Die Installation ist ganz einfach und Du benötigst keine technischen Kenntnisse
 
 ## Firmware-Installation
 
-Schritt für Schritt Anleitungen für die Neuinstallation der Freifunk Vogtland Firmware auf einem Geräte mit originaler Firmware werden im [Freifunk Wiki](https://wiki.freifunk.net/Freifunk_Firmware_Gluon/Installieren) bereitgestellt. Für die verschiedenen Geräte angepasste Versionen der im Freifunk Vogtland eingesetzte Firmware, befinden sich auf [firmware.freifunk-vogtland.net](http://firmware.freifunk-vogtland.net/firmware/stable/). In den meisten Fällen wird ein sogenanntes **factory**-Image benötigt.
+Schritt für Schritt Anleitungen für die Neuinstallation der Freifunk Vogtland Firmware auf einem Geräte mit originaler Firmware werden im [Freifunk Wiki](https://wiki.freifunk.net/Kategorie:Flash-Anleitungen) bereitgestellt. Für die verschiedenen Geräte angepasste Versionen der im Freifunk Vogtland eingesetzte Firmware, befinden sich auf [firmware.freifunk-vogtland.net](http://firmware.freifunk-vogtland.net/firmware/stable/). In den meisten Fällen wird ein sogenanntes **factory**-Image benötigt.
 
 Falls du auf deinem Router bereits eine andere Freifunk Firmware, oder eine offene Router Firmware wie OpenWRT installiert hast, benutze bitte ein "[sysupgrade](http://firmware.freifunk-vogtland.net/firmware/stable/sysupgrade/)" anstelle des "factory" Firmware Image. Hierbei muss unbedingt beachtet werden, dass man die Konfiguration beim Updaten nicht übernehmen lassen darf.
 
