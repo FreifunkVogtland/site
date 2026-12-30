@@ -1,0 +1,15 @@
+{{ define "hero" }}{{ with .Params.video }}<div class="hero">{{ partial "video.html" . }}</div>{{ end }}{{ end }}
+{{ define "main" }}
+<h1 class="visually-hidden">Freifunk Vogtland</h1>
+<div class="features">
+{{ range .Params.features }}
+  <section>
+    <div class="circle">{{ partial "icon.html" .icon }}</div>
+    <h2>{{ with .url }}<a href="{{ . }}">{{ end }}{{ .title }}{{ if .url }}</a>{{ end }}</h2>
+    <p>{{ .text }}</p>
+    {{ with .url }}<a class="more" href="{{ . }}">{{ end }}{{ with .link }}{{ . }} ▸{{ end }}{{ if .url }}</a>{{ end }}
+  </section>
+{{ end }}
+</div>
+{{ .Content }}
+{{ end }}

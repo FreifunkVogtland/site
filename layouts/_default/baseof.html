@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{{- $title := .Title }}
+{{- if eq .Kind "404" }}{{ $title = "Seite nicht gefunden" }}{{ end }}
+{{- $description := .Description }}
+{{- if and (not $description) .IsPage (not .Params.versteckt) }}{{ $description = strings.Trim (.Summary | plainify | htmlUnescape | truncate 155) " \n" }}{{ end }}
+{{- $description = $description | default site.Params.description }}
+{{- $image := .Params.image | default (index (.Params.video | default dict) "image") | default site.Params.logo }}
+<title>{{ if not .IsHome }}{{ $title }} – {{ end }}{{ site.Title }}</title>
+<meta name="description" content="{{ $description }}">
+<meta property="og:site_name" content="{{ site.Title }}">
+<meta property="og:title" content="{{ if .IsHome }}{{ site.Title }}{{ else }}{{ $title }}{{ end }}">
+<meta property="og:description" content="{{ $description }}">
+<meta property="og:type" content="{{ if eq .Type "technik-blog" }}{{ if .IsPage }}article{{ else }}website{{ end }}{{ else }}website{{ end }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:image" content="{{ $image | absURL }}">
+{{ if .Params.versteckt }}<meta name="robots" content="noindex">{{ end }}
+<link rel="canonical" href="{{ .Permalink }}">
+<link rel="icon" href="/favicon.ico">
+{{ with site.GetPage "/technik-blog" }}{{ with .OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="Technik Blog – {{ site.Title }}">{{ end }}{{ end }}
+{{- $css := resources.Get "css/main.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+{{- $js := resources.Get "js/main.js" | minify | fingerprint }}
+<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+{{ if .HasShortcode "kontaktformular" }}
+<script type="module" src="/altcha/altcha.js"></script>
+<script type="module" src="/altcha/de.js"></script>
+{{ end }}
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<header class="wrap">
+  <a href="/"><img src="{{ site.Params.logo }}" width="166" height="150" alt="{{ site.Title }}"></a>
+</header>
+{{ partial "menu.html" . }}
+{{ block "hero" . }}{{ end }}
+<div class="wrap columns">
+  <main id="inhalt">{{ block "main" . }}{{ end }}</main>
+  {{ partialCached "sidebar.html" . }}
+</div>
+<footer>
+  <ul class="wrap">
+    {{ range site.Menus.footer }}<li><a href="{{ .URL }}">{{ .Name }}</a></li>{{ end }}
+  </ul>
+</footer>
+</body>
+</html>

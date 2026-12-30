@@ -1,0 +1,10 @@
+{{- $provider := "YouTube" }}
+{{- $link := printf "https://www.youtube.com/watch?v=%s" .id }}
+{{- $player := printf "https://www.youtube-nocookie.com/embed/%s?autoplay=1" .id }}
+{{- with .peertube }}
+  {{- $provider = . }}
+  {{- $link = printf "https://%s/w/%s" . $.id }}
+  {{- /* Without p2p=0, the IP address of a visitor is visible to other viewers */}}
+  {{- $player = printf "https://%s/videos/embed/%s?autoplay=1&p2p=0" . $.id }}
+{{- end -}}
+<a class="video" href="{{ $link }}" data-player="{{ $player }}" data-title="{{ .title }}" aria-label="Video abspielen (lädt Inhalte von {{ $provider }}): {{ .title }}"><img src="{{ .image }}" alt=""></a>

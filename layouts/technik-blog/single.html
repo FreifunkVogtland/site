@@ -1,0 +1,15 @@
+{{ define "main" }}
+<article>
+<h1>{{ .Title }}</h1>
+<p class="meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02.01.2006" }}</time></p>
+{{ with .Params.image }}<img src="{{ . }}" alt="">{{ end }}
+{{ .Content }}
+{{ with .GetTerms "tag" }}<p class="meta">Schlagwörter: {{ range $i, $t := . }}{{ if $i }}, {{ end }}<a href="{{ $t.RelPermalink }}">{{ $t.LinkTitle }}</a>{{ end }}</p>{{ end }}
+</article>
+{{ if or .PrevInSection .NextInSection }}
+<nav class="pager" aria-label="Weitere Beiträge">
+  {{ with .PrevInSection }}<a class="prev" rel="prev" href="{{ .RelPermalink }}"><small>← Älterer Beitrag</small>{{ .Title }}</a>{{ end }}
+  {{ with .NextInSection }}<a class="next" rel="next" href="{{ .RelPermalink }}"><small>Neuerer Beitrag →</small>{{ .Title }}</a>{{ end }}
+</nav>
+{{ end }}
+{{ end }}

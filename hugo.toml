@@ -1,0 +1,230 @@
+baseURL = "https://vogtland.freifunk.net/"
+defaultContentLanguage = "de"
+title = "vogtland.freifunk.net"
+enableRobotsTXT = true
+capitalizeListTitles = false
+timeZone = "Europe/Berlin"
+
+# Singular, so that the URLs stay /tag/...
+[taxonomies]
+tag = "tag"
+
+[markup.goldmark.extensions.typographer]
+leftDoubleQuote = "&bdquo;"
+rightDoubleQuote = "&ldquo;"
+leftSingleQuote = "&sbquo;"
+rightSingleQuote = "&lsquo;"
+
+[permalinks]
+technik-blog = "/:slug/"
+
+[outputs]
+home = ["html"]
+section = ["html", "rss"]
+taxonomy = ["html"]
+term = ["html"]
+
+[params]
+description = "Freifunk Vogtland – freies WLAN für alle"
+logo = "/wordpress/wp-content/uploads/2017/02/freifunk-vogtland_domain-name_h150.png"
+
+[[params.social]]
+name = "Facebook"
+icon = "facebook"
+url = "https://www.facebook.com/vogtland.freifunk.net/"
+[[params.social]]
+name = "Mastodon"
+icon = "mastodon"
+url = "https://vogtland.social/@Freifunk"
+[[params.social]]
+name = "X (Twitter)"
+icon = "twitter-x"
+url = "https://twitter.com/freifunkv"
+[[params.social]]
+name = "GitHub"
+icon = "github"
+url = "https://github.com/FreifunkVogtland"
+[[params.social]]
+name = "E-Mail"
+icon = "envelope-fill"
+url = "mailto:kontakt@freifunk-vogtland.net"
+
+[[params.partners]]
+name = "Vogtland Tourismus"
+url = "http://www.vogtland-tourismus.de/"
+image = "/wordpress/wp-content/uploads/2017/02/logo-vogtland-tourismus.png"
+[[params.partners]]
+name = "Dachverband Stadtmarketing Plauen e.V."
+url = "http://www.stadtmarketing-plauen.de/"
+image = "/wordpress/wp-content/uploads/2017/02/dachverband-stadtmarketing-pl.png"
+text = "Wir sind Mitglied im Dachverband Stadtmarketing Plauen e.V."
+[[params.partners]]
+name = "linevast.de - Droptop GmbH"
+url = "https://linevast.de"
+image = "/wordpress/wp-content/uploads/2018/03/logo_new_blau6.png.pagespeed.ce_.g96OALBbd3.png"
+
+[[menus.main]]
+name = "Home"
+url = "/"
+weight = 10
+identifier = "home"
+
+[[menus.main]]
+name = "Was ist Freifunk"
+weight = 20
+identifier = "was-ist-freifunk"
+
+[[menus.main]]
+name = "Was ist Freifunk?"
+url = "/was-ist-freifunk/"
+weight = 10
+parent = "was-ist-freifunk"
+
+[[menus.main]]
+name = "Freifunk Videos"
+url = "/freifunk-videos/"
+weight = 20
+parent = "was-ist-freifunk"
+
+[[menus.main]]
+name = "Wieso braucht man Freifunk?"
+url = "/wieso-braucht-man-freifunk/"
+weight = 30
+parent = "was-ist-freifunk"
+
+[[menus.main]]
+name = "Tipps zum Umgang mit öffentlichen Netzwerken"
+url = "https://wiki.freifunk.net/Sicherheit"
+weight = 40
+parent = "was-ist-freifunk"
+
+[[menus.main]]
+name = "Mitmachen"
+weight = 30
+identifier = "mitmachen"
+
+[[menus.main]]
+name = "Wie kann ich mitmachen?"
+url = "/mitmachen/"
+weight = 10
+parent = "mitmachen"
+
+[[menus.main]]
+name = "Partner"
+url = "/partner/"
+weight = 20
+parent = "mitmachen"
+
+[[menus.main]]
+name = "HotSpot Karte"
+url = "/map/"
+weight = 40
+identifier = "hotspot-karte"
+
+[[menus.main]]
+name = "Technik"
+weight = 50
+identifier = "technik"
+
+[[menus.main]]
+name = "Freifunk Vogtland Router Firmware installieren"
+url = "/freifunk-vogtland-router-firmware-einspielen/"
+weight = 10
+parent = "technik"
+
+[[menus.main]]
+name = "Freifunk Vogtland Router konfigurieren"
+url = "/freifunk-vogtland-router-konfigurieren/"
+weight = 20
+parent = "technik"
+
+[[menus.main]]
+name = "Freifunk Router richtig benennen"
+url = "/router-richtig-benennen/"
+weight = 30
+parent = "technik"
+
+[[menus.main]]
+name = "Firmware Download"
+url = "http://firmware.freifunk-vogtland.net/firmware/"
+weight = 40
+parent = "technik"
+
+[[menus.main]]
+name = "Technik Blog"
+url = "/technik-blog/"
+weight = 50
+parent = "technik"
+
+[[menus.main]]
+name = "Community"
+weight = 60
+identifier = "community"
+
+[[menus.main]]
+name = "Wer ist Freifunk Vogtland?"
+url = "/wer-ist-freifunk-vogtland/"
+weight = 10
+parent = "community"
+
+[[menus.main]]
+name = "Sponsoren"
+url = "/sponsoren/"
+weight = 20
+parent = "community"
+
+[[menus.main]]
+name = "FAQ"
+weight = 70
+identifier = "faq"
+
+[[menus.main]]
+name = "Häufig gestellte Fragen (FAQ)"
+url = "/haeufig-gestellte-fragen_faq/"
+weight = 10
+parent = "faq"
+
+[[menus.main]]
+name = "Welche Router kann ich verwenden?"
+url = "/welche-router-kann-ich-verwenden/"
+weight = 20
+parent = "faq"
+
+[[menus.main]]
+name = "Freifunk Vogtland Wiki"
+url = "https://wiki.freifunk.net/Freifunk_Vogtland"
+weight = 30
+parent = "faq"
+
+[[menus.main]]
+name = "Kontakt"
+url = "/kontakt/"
+weight = 80
+identifier = "kontakt"
+
+[[menus.main]]
+name = "Pressematerial zum Download"
+url = "/pressematerial-zum-download/"
+weight = 10
+parent = "kontakt"
+
+[[menus.footer]]
+name = "Impressum"
+url = "/impressum/"
+weight = 10
+
+[[menus.footer]]
+name = "Datenschutzerklärung"
+url = "/datenschutzerklaerung/"
+weight = 20
+
+[[menus.footer]]
+name = "Haftungsausschluss (Disclaimer)"
+url = "/haftungsausschluss/"
+weight = 30
+
+[[menus.footer]]
+name = "Sitemap"
+url = "/sitemap/"
+weight = 40
+

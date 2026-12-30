@@ -1,0 +1,9 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+<ul>
+{{ range site.Menus.main }}
+  <li>{{ with .URL }}<a href="{{ . }}">{{ end }}{{ .Name }}{{ if .URL }}</a>{{ end }}
+  {{ with .Children }}<ul>{{ range . }}<li><a href="{{ .URL }}">{{ .Name }}</a></li>{{ end }}</ul>{{ end }}</li>
+{{ end }}
+</ul>
+{{ end }}

@@ -1,0 +1,11 @@
+<aside>
+  <h2>Sozial</h2>
+  <p class="social">
+    {{ range site.Params.social }}<a href="{{ .url | safeURL }}" title="{{ .name }}" aria-label="{{ .name }}">{{ partial "icon.html" .icon }}</a>
+    {{ end }}
+  </p>
+  <hr>
+  {{ range site.Params.partners }}
+  <p class="partner"><a href="{{ .url }}"><img src="{{ .image }}" alt="{{ .name }}" loading="lazy"></a>{{ with .text }}<br>{{ . }}{{ end }}</p>
+  {{ end }}
+</aside>

@@ -1,0 +1,14 @@
+<nav class="menu" aria-label="Hauptmenü">
+  <div class="wrap">
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu">☰ Menü</button>
+    <ul id="menu">
+    {{ range site.Menus.main }}
+      <li>
+        {{ if .URL }}<a href="{{ .URL }}"{{ if eq .URL $.RelPermalink }} aria-current="page"{{ end }}>{{ .Name }}</a>
+        {{ else }}<button type="button" class="submenu-toggle" aria-expanded="false">{{ .Name }}</button>{{ end }}
+        {{ with .Children }}<ul>{{ range . }}<li><a href="{{ .URL }}"{{ if eq .URL $.RelPermalink }} aria-current="page"{{ end }}>{{ .Name }}</a></li>{{ end }}</ul>{{ end }}
+      </li>
+    {{ end }}
+    </ul>
+  </div>
+</nav>

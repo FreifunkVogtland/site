@@ -1,0 +1,20 @@
+<form class="contact" action="/api/contact" method="post">
+  <label>Dein Name (Pflichtfeld)
+    <input type="text" name="name" maxlength="400" autocomplete="name" required></label>
+  <label>Deine E-Mail (Pflichtfeld)
+    <input type="email" name="email" maxlength="400" autocomplete="email" required></label>
+  <label>Betreff
+    <input type="text" name="subject" maxlength="400"></label>
+  <label>Deine Nachricht an uns (Pflichtfeld)
+    <textarea name="message" rows="10" maxlength="2000" required></textarea></label>
+  <div class="visually-hidden" aria-hidden="true">
+    <label>Bitte leer lassen <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+  </div>
+  <p><strong>Hinweis zum Kontaktformular:</strong> Wir benötigen deinen Namen, um dich ansprechen zu können und deine Mail-Adresse um dir antworten zu können.</p>
+  <p><strong>Datenschutzhinweis:</strong> Deine Anfrage wird verschlüsselt übertragen. Du erklärst dich damit einverstanden, dass wir die Angaben zur Beantwortung Deiner Anfrage verwenden dürfen. Weitere Informationen zum Datenschutz und Widerrufhinweise findest du in unserer <a href="/datenschutzerklaerung/">Datenschutzerklärung</a>.</p>
+  <label class="check"><input type="checkbox" name="accept" value="ja" required> Ich akzeptiere</label>
+  <altcha-widget challenge="/api/challenge" language="de" auto="onsubmit"></altcha-widget>
+  <noscript><p>Das Formular benötigt JavaScript. Du kannst uns auch direkt eine E-Mail schreiben: <a href="mailto:kontakt@freifunk-vogtland.net">kontakt@freifunk-vogtland.net</a></p></noscript>
+  <button type="submit">Absenden</button>
+  <p id="send-status" role="status"></p>
+</form>
