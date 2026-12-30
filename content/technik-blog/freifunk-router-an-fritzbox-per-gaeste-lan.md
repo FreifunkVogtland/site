@@ -26,7 +26,7 @@ Wenn man eine aktuellen FritzBox mit 4 LAN-Ports besitzt, ist es möglich, die B
 - Filterliste „alles außer Surfen und Mailen“ bearbeiten (Stift-Symbol)  
   [![Filterliste bearbeiten](/wordpress/wp-content/uploads/2017/02/Bildschirmfoto-2018-06-17-um-00.05.13-1024x88.png)](/wordpress/wp-content/uploads/2017/02/Bildschirmfoto-2018-06-17-um-00.05.13.png)
 
-- Folgende Einstellungen wie in dem Bild unten übernehmen. Benötigt werden die udp-Ports aus dem Artikel [Firewall Port-Freigaben und Ziel-Adressen](/firewall-port-freigaben-und-ziel-adressen/).  
+- Folgende Einstellungen wie in dem Bild unten übernehmen. Benötigt werden die udp-Ports aus dem Artikel [Firewall Port-Freigaben und Ziel-Adressen](/firewall-port-freigaben-und-ziel-adressen/). Der Eintrag 11000-11099 im Bild wird nicht mehr benötigt.  
   [![Netzwerkanwendung mit den Freifunk-Ports](/wordpress/wp-content/uploads/2017/02/Bildschirmfoto-2018-06-17-um-00.08.50-300x172.png)](/wordpress/wp-content/uploads/2017/02/Bildschirmfoto-2018-06-17-um-00.08.50.png)
 
 - Änderungen an der Liste speichern
