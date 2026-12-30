@@ -57,7 +57,8 @@ Nehmen Sie mit dem Websitebetreiber durch die angebotenen Kontaktmöglichkeiten
 Verbindung auf, werden Ihre Angaben gespeichert, damit auf diese zur Bearbeitung
 und Beantwortung Ihrer Anfrage und für den Fall von Anschlussfragen
 zurückgegriffen werden kann. Ohne Ihre Einwilligung werden diese Daten nicht an
-Dritte weitergegeben.
+Dritte weitergegeben. Nachrichten über das Kontaktformular werden vor dem
+Versand durch den Dienst Akismet auf Spam geprüft, siehe unten.
 
 Das Kontaktformular übermittelt Ihren Namen, Ihre E-Mail-Adresse, den Betreff
 und Ihre Nachricht verschlüsselt an unseren Server. Dieser leitet die Angaben
@@ -66,6 +67,24 @@ als E-Mail an uns weiter.
 Zum Schutz vor Spam löst Ihr Browser beim Absenden automatisch eine kleine
 Rechenaufgabe (ALTCHA). Die Software dafür läuft auf unserem eigenen Server. Es
 werden dabei keine Daten an Dritte übertragen und keine Cookies gesetzt.
+
+Anschließend prüft unser Server mit dem Dienst Akismet, ob die Nachricht Spam
+ist. Anbieter ist die Aut O’Mattic A8C Ireland Ltd., 6th Floor, South Bank
+House, Barrow Street, Dublin 4, D04 TR29, Irland, ein Unternehmen der Automattic
+Inc., USA. Dafür übertragen wir folgende Daten:
+
+- Name, E-Mail-Adresse, Betreff und Nachricht
+- IP-Adresse
+- Kennung des Browsers (User-Agent)
+- Adresse der Seite, von der das Formular abgeschickt wurde
+
+Die Daten können dabei auch in die USA übertragen werden. Stuft Akismet eine
+Nachricht als Spam ein, wird sie nicht an uns gesendet und Sie sehen eine
+Fehlermeldung. Weitere Informationen (englisch):
+<https://automattic.com/privacy-notice/>
+
+Wenn Sie diese Prüfung nicht möchten, schreiben Sie uns bitte direkt eine E-Mail
+an [kontakt@freifunk-vogtland.net](mailto:kontakt@freifunk-vogtland.net).
 
 ### Mailingliste
 
