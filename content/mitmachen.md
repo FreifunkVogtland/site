@@ -1,7 +1,7 @@
 ---
 title: "Wie kann ich mitmachen?"
 date: 2016-05-12
-lastmod: 2022-11-21
+lastmod: 2026-12-30
 ---
 
 Es gibt viele Wege wie du uns und die Freifunkidee unterstützen kannst. Wir betreiben Freifunk ehrenamtlich, verdienen damit kein Geld und sind auf Hilfe und Spenden angewiesen. Auch über Sachspenden in Form von unterstützten Routern freuen wir uns sehr.
@@ -10,11 +10,7 @@ Es gibt viele Wege wie du uns und die Freifunkidee unterstützen kannst. Wir bet
 
 Um Teil des Freifunknetzes zu werden, benötigst du lediglich einen günstigen Freifunkrouter und ein wenig Platz um diesen aufzustellen. Dieser Router verbindet sich mit anderen Routern in deiner Nähe und unseren Servern. Jeder Router stellt einen Netzwerkknoten dar. Dadurch entsteht ein öffentlich und anonym zugängliches Netzwerk. Jeder ist dazu eingeladen Freifunk zu nutzen und zu unterstützen. Natürlich können sich auch Nicht-Techniker aktiv in der Gestaltung des Freifunknetzes im Vogtland beteiligen. Die Kosten für einen eigenen Freifunk-Router betragen, je nach Model, ca. 20 Euro. Wir empfehlen den TP-Link TL-WR842ND für ca. 35 Euro. Professionellere Geräte, welche für Outdoor geeignet sind, kosten ca. 80 Euro (z.B. die Ubiquiti NanoStation M2). Hinzu kommen die jährlichen Stromkosten, die in der Regel weniger als zehn Euro pro Jahr betragen.
 
-Oftmals stellt sich die Frage wie es um den rechtlichen Rahmen bestellt ist, wenn man einen Internetanschluss in Deutschland zur Verfügung stellt. Der entscheidende Punkt bei der Bereitstellung eines offenen WLAN ist die [Störerhaftung](http://de.wikipedia.org/wiki/St%C3%B6rerhaftung). Die Störerhaftung besagt, dass z.B. bei Urheberrechtsverletzungen, welche durch Gäste verursacht werden können, der Betreiber eines WLAN verschuldensunabhängig haftbar gemacht werden kann. Allerdings ist die große Koalition gerade dabei einen Gesetzesentwurf zu erstellen, welcher den Anschlussinhaber von der Haftung befreit.
-
-Um das Problem der Störerhaftung aktuell zu umgehen, nutzen wir ein Konzept, welches schon seit Langem erfolgreich in anderen Freifunk-Communities eingesetzt wird. Freifunk ist damit völlig legal!
-
-Da der Betreiber unserer Server ein Internetanbieter ist und der Internetverkehr der Freifunkrouter über diese Server umgeleitet wird, muss sich jemand, der einen Knoten aufstellt, keine Sorgen um rechtliche Probleme machen. Wenn ein Unbekannter beispielsweise urheberrechtlich geschützte Filme oder Musik herunterlädt, entfällt bei Freifunk Vogtland die Störerhaftung für den Aufsteller des Knotens, da wir die Daten von den Freifunk Routern durch einen so genannten [VPN](https://de.wikipedia.org/wiki/Virtual_Private_Network) Tunnel an unsere Server leiten. Im Internet gibt sich der Freifunkknoten nur als Freifunk-Router zu erkennen.
+Rechtliche Sorgen musst du dir dabei nicht machen. Warum das so ist, erklären wir in den [häufig gestellten Fragen](/haeufig-gestellte-fragen_faq/#ist-das-wirklich-rechtssicher).
 
 ## Freifunk-Router Abholen (empfohlen)
 

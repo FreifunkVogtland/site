@@ -1,7 +1,7 @@
 ---
 title: "Häufig gestellte Fragen (FAQ)"
 date: 2016-10-13
-lastmod: 2018-08-25
+lastmod: 2026-12-30
 ---
 
 ## Ist WLAN-Strahlung gefährlich?
@@ -10,9 +10,13 @@ Anders, als z.B. Sendemasten für Mobilfunk (Handynetze), die mit Leistungen von
 WLAN darf daher auch völlig lizenzfrei, von jedem, überall verwendet werden und ist mittlerweile auch in fast allen Haushalten und quasi jedem Computer und Smartphone anzutreffen.  
 Die von Freifunk verwendete Technik sind handelsübliche WLAN-Geräte mit angepasster Software. Nicht nur Hochfrequenzexperten, sondern auch das Bundesamt für Strahlenschutz (BfS) hält diese Technik für [unbedenklich](https://www.bfs.de/DE/themen/emf/hff/quellen/kabellos/kabellos_node.html).
 
-## Ist das wirklich Rechtssicher?
+## Ist das wirklich rechtssicher?
 
-Hier gibt es eine gute Stellungnahme der [Anwaltskanzlei Feuerhake](https://www.anwaltskanzlei-feuerhake.de/freifunk) mit einigen Details. Die Situation von Freifunk Goettingen ist auf unsere Situation uebetragbar. Hier wurden im allgemeinen [Freifunk Wiki](https://wiki.freifunk.net/FAQ_Rechtliches) diverse rechtliche Infos (auch über Stoererhaftung hinaus) zusammengetragen. Wie bereits erwaehnt ist unser Internet-Gateway (Foerderverein freie Netzwerke e.V.), deren IP-Adressen auch im Internet fuer Verbindungen aus unserem Netz sichtbar werden, selbst [Provider](https://www.bundesnetzagentur.de/SharedDocs/Downloads/DE/Sachgebiete/Telekommunikation/Unternehmen_Institutionen/Anbieterpflichten/Meldepflicht/TKDiensteanbieterPDF.pdf?__blob=publicationFile&v=54): Freifunk Rheinland e.V. Eickener Straße 83 41061 Mönchengladbach Reg-Nr. 15/130 Desweiteren ist der [Förderverein Freie Netzwerke e.V.](https://foerderverein.freie-netzwerke.de/) politisch auch gegen die Stoererhaftung sehr aktiv. Weitere Informationen unter: <https://freifunkstattangst.de/>
+Ja. Früher konnte der Betreiber eines offenen WLANs für Rechtsverletzungen seiner Gäste haftbar gemacht werden (Störerhaftung). Seit einer Gesetzesänderung im Herbst 2017 ist das grundsätzlich nicht mehr so. Heute steht das in [§ 7 Abs. 3 des Digitale-Dienste-Gesetzes](https://www.gesetze-im-internet.de/ddg/__7.html).
+
+Außerdem leitet dein Freifunk-Router die Daten der Nutzer durch einen [VPN](https://de.wikipedia.org/wiki/Virtual_Private_Network)-Tunnel zu unseren Servern. Von dort gehen sie über [Freifunk Rheinland e.V.](https://www.freifunk-rheinland.net/) ins Internet. Im Internet ist deshalb eine IP-Adresse von Freifunk Rheinland sichtbar und nicht die Adresse deines Anschlusses. Freifunk Rheinland ist selbst als Internetanbieter bei der Bundesnetzagentur registriert (Reg-Nr. 15/130).
+
+Weitere Informationen findest du im [Freifunk Wiki](https://wiki.freifunk.net/FAQ_Rechtliches) und bei der [Anwaltskanzlei Feuerhake](https://www.anwaltskanzlei-feuerhake.de/freifunk).
 
 ## Was ist ein Knoten?
 

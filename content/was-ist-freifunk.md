@@ -13,7 +13,7 @@ Die Informations- und Kommunikationsfreiheit im Internet wird zunehmend eingesch
 
 ### Wie funktioniert Freifunk?
 
-Über das Freifunk WLAN-Netzwerk kann das Internet genutzt werden. Jeder Freifunk-Router mit direktem Internetzugang baut einen sogenannten VPN-Tunnel zu Servern des Freifunk Vogtland auf. Durch diese Tunnel wird der gesamte Datenverkehr gebündelt an das Backbone des Freifunk Rheinland übertragen. Die einzelnen Routerbetreiber sind anhand der übertragenen Daten nicht identifizierbar oder rückverfolgbar. Die sogenannte Störerhaftung kann die Routerbetreiber die ihren Internetanschluß teilenalso nicht betreffen.
+Über das Freifunk WLAN-Netzwerk kann das Internet genutzt werden. Jeder Freifunk-Router mit direktem Internetzugang baut einen sogenannten VPN-Tunnel zu Servern des Freifunk Vogtland auf. Durch diese Tunnel wird der gesamte Datenverkehr gebündelt an das Backbone des Freifunk Rheinland übertragen. Die einzelnen Routerbetreiber sind anhand der übertragenen Daten nicht identifizierbar oder rückverfolgbar. Mehr dazu steht in den [häufig gestellten Fragen](/haeufig-gestellte-fragen_faq/#ist-das-wirklich-rechtssicher).
 
 ![Schema: Freifunk-Router vermaschen sich und sind über das Internet mit den Servern von Freifunk Vogtland verbunden](/wordpress/wp-content/uploads/2016/06/freifunk-netz.png)
 

@@ -47,7 +47,7 @@ Freifunk steht für freie Kommunikation in digitalen Datennetzen. Wir verstehen 
 
 Die Ziele von Freifunk Vogtland sind die Vernetzung des gesamten [VOGTLAND](https://www.facebook.com/UrlaubimVogtland/)s zur Steigerung der Lebensqualität und zur Verbesserung der Attraktivität.
 
-Freifunk ist völlig kostenlos und wird durch Spenden finanziert. Mit Freifunk können auch Laden- und Gaststättenbesitzer ihren Kunden und Gästen ohne großen finanziellen Aufwand und verbunden mit dem Schutz vor der sogenannten Störerhaftung einen echten Mehrwert bieten.
+Freifunk ist völlig kostenlos und wird durch Spenden finanziert. Mit Freifunk können auch Laden- und Gaststättenbesitzer ihren Kunden und Gästen ohne großen finanziellen Aufwand und [rechtlich abgesichert](/haeufig-gestellte-fragen_faq/#ist-das-wirklich-rechtssicher) einen echten Mehrwert bieten.
 
 ---
 
