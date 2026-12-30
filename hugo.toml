@@ -144,6 +144,12 @@ weight = 50
 parent = "anleitungen"
 
 [[menus.main]]
+name = "Aufbauten aus der Community"
+url = "/anleitungen/#aufbauten"
+weight = 60
+parent = "anleitungen"
+
+[[menus.main]]
 name = "Technik Blog"
 url = "/technik-blog/"
 weight = 70

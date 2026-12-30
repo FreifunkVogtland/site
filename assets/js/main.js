@@ -39,7 +39,8 @@ menu.addEventListener("focusout", (event) => {
   }
 });
 document.addEventListener("click", (event) => {
-  if (!menu.contains(event.target)) {
+  // A link may only jump to another part of the page
+  if (!event.target.closest(".submenu-toggle")) {
     closeSubmenusOnDesktop();
   }
 });

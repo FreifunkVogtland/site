@@ -66,6 +66,12 @@ iframe.video { aspect-ratio: 16 / 9; }
 .teaser { border-bottom: 1px solid #ddd; padding-bottom: 1.5rem; margin-bottom: 1.5rem; }
 .teaser h2 { margin-bottom: 0; }
 
+.cards { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: 20px; }
+.cards li { border: 1px solid #ddd; border-top: 3px solid var(--pink); padding: 1rem; }
+.cards h3 { margin: 0; font-size: 1.05rem; font-weight: bold; }
+.cards p { margin: .5rem 0 0; }
+.cards p:first-child { margin-top: 0; }
+
 .pager { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; border-top: 2px solid var(--pink); margin-top: 2.5rem; padding-top: 1rem; }
 .pager a { flex: 0 1 45%; min-width: 200px; text-decoration: none; }
 .pager a:hover { text-decoration: underline; }

@@ -1,0 +1,6 @@
+titel: Offloader auf einem alten PC mit externem Access Point
+art: Offloader
+text: Ein ausgedienter PC (x86-64) übernimmt die Freifunk-Funktion. Ein TP-Link EAP225 Outdoor stellt mit seiner originalen Firmware das WLAN bereit.
+autor: Justin Stephan
+stand: 2026-10-21
+url: https://github.com/justin1703/freifunk-vogtland-hardware/blob/main/guides/offloader/physical/README.md

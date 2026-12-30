@@ -1,6 +1,6 @@
 ---
 title: Anleitungen
-description: Schritt für Schritt zum eigenen Freifunk-Router
+description: Freifunk-Router einrichten und Aufbauten aus der Community nachbauen
 ---
 
 ## Schritt für Schritt zum eigenen Freifunk-Router

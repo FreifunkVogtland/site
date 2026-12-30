@@ -1,0 +1,17 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+{{ .Content }}
+<h2 id="aufbauten">Aufbauten aus der Community</h2>
+<p>Freifunker zeigen hier, wie sie ihre Technik aufgebaut und eingerichtet haben. Die Anleitungen liegen auf den Seiten der jeweiligen Autoren. Du hast selbst etwas dokumentiert? <a href="/kontakt/">Schick uns den Link!</a></p>
+<ul class="cards">
+{{ range sort site.Data.aufbauten "titel" }}
+  <li>
+    {{ with .bild }}<img src="{{ . }}" alt="" loading="lazy">{{ end }}
+    <p class="meta">{{ .art }}{{ with .status }} · {{ . }}{{ end }}</p>
+    <h3><a href="{{ .url }}">{{ .titel }}</a></h3>
+    <p>{{ .text }}</p>
+    <p class="meta">{{ .autor }}, Stand {{ (time.AsTime .stand).Format "02.01.2006" }}</p>
+  </li>
+{{ end }}
+</ul>
+{{ end }}

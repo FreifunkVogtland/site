@@ -1,0 +1,6 @@
+titel: Offloader als virtuelle Maschine unter Proxmox VE
+art: Offloader
+text: Freifunk läuft als virtuelle Maschine mit zwei Netzwerkkarten auf einem vorhandenen Proxmox-Server.
+autor: Justin Stephan
+stand: 2026-10-21
+url: https://github.com/justin1703/freifunk-vogtland-hardware/blob/main/guides/offloader/proxmox/README.md

@@ -37,6 +37,18 @@ New blog post: `content/technik-blog/NAME.md`
 
 Hugo skips posts with a date in the future.
 
+New setup of the community on `/anleitungen/`, one file per setup in
+`data/aufbauten/`:
+
+    titel: Titel
+    art: Router
+    status: in Planung                # optional
+    text: Kurze Beschreibung.
+    autor: Name
+    stand: 2026-01-31
+    url: https://example.org/anleitung
+    bild: /pfad/bild.jpg              # optional, needs the permission of the author
+
 Video, loaded from YouTube only after a click:
 
     {{< youtube-klick id="VIDEO-ID" title="Titel" image="/pfad/vorschau.jpg" >}}
