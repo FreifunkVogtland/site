@@ -101,7 +101,7 @@ Alles richtig? Gut! Dann klicke auf „Save & Restart“!
 
 ### Expert Mode
 
-Wenn du nun noch Experteneinstellungen vornehmen möchtest, bitte den Router nochmal wie oben beschrieben in den Config-Mode versetzen. Danach können Einstellung, wie Mesh per LAN oder Privates WLAN boosten einstellt werden. Mehr dazu findest du in der [Gluon-Dokumentation](https://gluon.readthedocs.io/en/v2016.1.5/user/getting_started.html). Ansonsten einfach mit dem nächsten Punkt fortfahren.
+Wenn du nun noch Experteneinstellungen vornehmen möchtest, bitte den Router nochmal wie oben beschrieben in den Config-Mode versetzen. Danach können Einstellung, wie Mesh per LAN oder Privates WLAN boosten einstellt werden. Mehr dazu findest du in der [Gluon-Dokumentation](https://gluon.readthedocs.io/en/latest/features/configmode.html#advanced-config-options). Ansonsten einfach mit dem nächsten Punkt fortfahren.
 
 ### An’s Internet anschließen
 
