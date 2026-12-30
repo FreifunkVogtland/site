@@ -27,7 +27,6 @@ Hier verlinken wir Partner, die uns unterstützen.
 ### Auerbach
 
 - [Restaurant Sirtaki](http://www.sirtaki-auerbach.de/)
-- [Computerservice WERKSTATT David Rötzschke](https://cwdr.de/) - Inklusive Routerverkauf
 
 ### Treuen
 
