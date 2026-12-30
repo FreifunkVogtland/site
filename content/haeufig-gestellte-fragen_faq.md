@@ -28,7 +28,7 @@ Ja, Du darfst Freifunk ohne zu bezahlen und schlechtes Gewissen nutzen! Und wenn
 
 ## Was kostet Freifunk?
 
-Wenn Du Freifunk nur auf einem WLAN-fähigen Gerät nutzen möchtest, dann fallen keine Kosten für Dich an. Falls Du selbst einen Freifunk-Zugang anbieten möchtest benötigst Du neben Deinem eigenen Internetanschluss einen passenden Router, der je nach Modell für ab 35 Euro bei uns erhältlich ist. Die jährlichen Stromkosten für das Betreiben des Routers belaufen sich auf etwa 5-10 Euro, weitere Kosten fallen nicht an.
+Wenn Du Freifunk nur auf einem WLAN-fähigen Gerät nutzen möchtest, dann fallen keine Kosten für Dich an. Falls Du selbst einen Freifunk-Zugang anbieten möchtest benötigst Du neben Deinem eigenen Internetanschluss einen passenden Router. Welchen wir empfehlen und was er kostet, steht unter [Welche Router kann ich verwenden?](/welche-router-kann-ich-verwenden/). Die jährlichen Stromkosten für das Betreiben des Routers belaufen sich auf etwa 5-10 Euro, weitere Kosten fallen nicht an.
 
 ## Ich habe keine Ahnung von Technik. Kann ich dennoch einen Zugangspunkt betreiben?
 
