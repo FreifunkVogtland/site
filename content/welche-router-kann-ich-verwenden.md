@@ -12,4 +12,4 @@ Unsere Firmware läuft auch auf vielen anderen Geräten. Welche das sind, siehst
 
 - [Supported Devices & Architectures — Gluon documentation](https://gluon.readthedocs.io/en/latest/user/supported_devices.html)
 - [Freifunk Firmware Gluon/Hardware – wiki.freifunk.net](https://wiki.freifunk.net/Freifunk_Firmware_Gluon/Hardware)
-- [Unterstützte Geräte – Freifunk Darmstadt](https://darmstadt.freifunk.net/mitmachen/unterstuetzte-geraete/)
+- [Kaufberatung – Freifunk Darmstadt](https://darmstadt.freifunk.net/mitmachen/kaufberatung/)

@@ -1,7 +1,7 @@
 ---
 title: "Partner"
 date: 2016-06-03
-lastmod: 2024-11-11
+lastmod: 2026-12-30
 ---
 
 Hier verlinken wir Partner, die uns unterstützen.
@@ -62,7 +62,7 @@ Hier verlinken wir Partner, die uns unterstützen.
 
 ### Reichenbach
 
-- [Lennartz Augenoptik](https://www.sehzentrum-sachsen.de/)
+- [Lennartz Augenoptik](https://lennartz-augenoptik.de/)
 - [Linke Reichenbach](http://www.dielinke-vogtland.de/)
 - [Systemhaus Bergholz Gmbh](https://systemhaus-bergholz.de/)
 

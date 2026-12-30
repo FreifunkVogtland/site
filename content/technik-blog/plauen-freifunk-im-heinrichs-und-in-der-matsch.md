@@ -9,7 +9,7 @@ image: "/wordpress/wp-content/uploads/2017/05/DSC0684.jpg"
 
 ### Freier Datenverkehr für die Gäste
 
-Das [Heinrichs](https://www.heinrichs-plauen.de/) und die [Matsch](https://matsch-plauen.jimdo.com/) in der Plauener Innenstadt bieten seit ein paar Tagen Freifunk für ihre Gäste und sind in das [Vogtland Freifunk Mesh](/map/) eingebunden. Die Gäste können damit frei ihren Online-Aktivitäten nachgehen, ohne sich in die Home-WLAN-Netzwerke der Gastronomie einloggen zu müssen – eine für beide Seiten vorteilhafte, sichere Lösung.
+Das [Heinrichs](https://www.heinrichs-plauen.de/) und die [Matsch](https://www.matsch-plauen.com/) in der Plauener Innenstadt bieten seit ein paar Tagen Freifunk für ihre Gäste und sind in das [Vogtland Freifunk Mesh](/map/) eingebunden. Die Gäste können damit frei ihren Online-Aktivitäten nachgehen, ohne sich in die Home-WLAN-Netzwerke der Gastronomie einloggen zu müssen – eine für beide Seiten vorteilhafte, sichere Lösung.
 
 ### Situation vor der Installation
 

@@ -22,7 +22,7 @@ Du hast Fragen, Anregungen oder Wünsche rund um das Thema Freifunk? Dann kannst
 
 ## IRC
 
-[ircs://irc.hackint.org/#ffv](https://webirc.hackint.org/#ircs://irc.hackint.org/#ffv)
+[ircs://irc.hackint.org/#ffv](https://chat.hackint.org/?join=ffv)
 
 ## Anschrift
 
