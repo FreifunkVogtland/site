@@ -17,6 +17,6 @@ title: Freifunk Videos
 ### Weiterführende Seiten
 
 - [FREIFUNK.NET – Hamburg](https://vimeo.com/74391222)
-- <https://blog.freifunk.net/video>
+- <https://blog.freifunk.net/tag/video/>
 - [FREIFUNK.NET – Ramón rockt!](https://vimeo.com/90669144)
 - <https://blog.freifunk.net/2009/freifunk-videos-wir-sind-das-netz-geschichte-philosophie-und-praxis-freier-netze>
