@@ -6,6 +6,10 @@ lastmod: 2026-12-30
 
 Es gibt viele Wege wie du uns und die Freifunkidee unterstützen kannst. Wir betreiben Freifunk ehrenamtlich, verdienen damit kein Geld und sind auf Hilfe und Spenden angewiesen. Auch über Sachspenden in Form von unterstützten Routern freuen wir uns sehr.
 
+## Treffen
+
+Wir treffen uns an jedem dritten Dienstag des Monats um 18 Uhr im [Sternenlabor Plauen](https://www.sternenlabor.de/) (Seminarstraße 13 - 15, 08523 Plauen). Die Treffen kündigen wir auch regelmäßig auf unserer [Mailingliste](/mailman3/hyperkitty/list/info@freifunk-vogtland.net/) an.
+
 ## Freifunkrouter aufstellen
 
 Um Teil des Freifunknetzes zu werden, benötigst du lediglich einen günstigen Freifunkrouter und ein wenig Platz um diesen aufzustellen. Dieser Router verbindet sich mit anderen Routern in deiner Nähe und unseren Servern. Jeder Router stellt einen Netzwerkknoten dar. Dadurch entsteht ein öffentlich und anonym zugängliches Netzwerk. Jeder ist dazu eingeladen Freifunk zu nutzen und zu unterstützen. Natürlich können sich auch Nicht-Techniker aktiv in der Gestaltung des Freifunknetzes im Vogtland beteiligen. Welche Geräte wir empfehlen und was sie kosten, steht unter [Welche Router kann ich verwenden?](/welche-router-kann-ich-verwenden/).
@@ -14,7 +18,7 @@ Rechtliche Sorgen musst du dir dabei nicht machen. Warum das so ist, erklären w
 
 ## Freifunk-Router Abholen (empfohlen)
 
-Auf unseren Treffen haben wir meist ein paar Router mit dabei, welche wir an Interessenten weiter geben. Ein Treffen bietet dir auch die Möglichkeit, bei einem kühlen oder heißen Getränk nützliche Tipps zum optimalen Freifunk-Betrieb zu erhalten oder offene Fragen zu klären. Dabei kannst du auch direkt die Community hinter Freifunk Vogtland kennen lernen und neue Kontakte knüpfen. Die Termine dazu findest du zuerst auf unserer [Facebook](https://www.facebook.com/vogtland.freifunk.net), [Mastodon](https://vogtland.social/@Freifunk) oder [Twitter](https://twitter.com/FreifunkV) Seite. Um uns die Arbeit etwas zu erleichtern, wäre es vorteilhaft wenn du uns vorher mitteilst, dass du an einem Treffen teilnimmst.
+Auf unseren [Treffen](#treffen) haben wir meist ein paar Router mit dabei, welche wir an Interessenten weiter geben. Ein Treffen bietet dir auch die Möglichkeit, bei einem kühlen oder heißen Getränk nützliche Tipps zum optimalen Freifunk-Betrieb zu erhalten oder offene Fragen zu klären. Dabei kannst du auch direkt die Community hinter Freifunk Vogtland kennen lernen und neue Kontakte knüpfen. Um uns die Arbeit etwas zu erleichtern, wäre es vorteilhaft wenn du uns vorher mitteilst, dass du an einem Treffen teilnimmst.
 
 ## Freifunk-Router selbst machen
 
