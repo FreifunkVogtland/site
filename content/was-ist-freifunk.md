@@ -1,10 +1,15 @@
 ---
 title: "Was ist Freifunk?"
+aliases: [/wieso-braucht-man-freifunk/]
 date: 2016-05-12
-lastmod: 2018-08-25
+lastmod: 2026-12-30
 ---
 
 Die Vision von Freifunk ist die Verbreitung freier Netzwerke, die Demokratisierung der Kommunikationsmedien und die Förderung lokaler Sozialstrukturen. Durch die Vernetzung ganzer Stadtteile wollen wir der digitalen Spaltung entgegenwirken und freie unabhängige Netzwerkstrukturen aufbauen. Konkret hat sich Freifunk zum Ziel gesetzt, offene WLAN-Netze einzurichten und diese miteinander zu verbinden. Dies ermöglicht einen freien Datenverkehr “durch die Luft” in der ganze Stadt innerhalb des Freifunk-Netzes. Freifunk ist somit eine offene nicht-kommerzielle hierarchielose Initiative für freie Funknetzwerke.
+
+### Wieso braucht man Freifunk?
+
+Die Informations- und Kommunikationsfreiheit im Internet wird zunehmend eingeschränkt. Trotz des Slogans „Internet für Alle“ gibt es Anzeichen einer digitalen Kluft – ärmere, weniger technisch versierte und ältere Menschen nehmen wenig oder gar nicht am Informationszeitalter teil. In dünn besiedelten und strukturschwachen Gebieten werden keine (bezahlbaren) Breitbandanschlüsse angeboten. Wir wollen das ändern. Außerdem gehört freies WLAN ohne komplizierte Anmeldung und Zeitbeschränkung heutzutage zum guten Ton einer Großstadt. Es ist eine Investition in die Zukunft unserer Heimat, macht sie attraktiver für Touristen und Investoren und schafft damit Arbeitsplätze.
 
 ### Wie funktioniert Freifunk?
 

@@ -75,12 +75,6 @@ weight = 10
 parent = "ueber-freifunk"
 
 [[menus.main]]
-name = "Wieso braucht man Freifunk?"
-url = "/wieso-braucht-man-freifunk/"
-weight = 20
-parent = "ueber-freifunk"
-
-[[menus.main]]
 name = "Freifunk Videos"
 url = "/freifunk-videos/"
 weight = 30
