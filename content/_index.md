@@ -22,9 +22,11 @@ features:
     text: Schaue auf unsere HotSpot Karte, um herauszufinden wo du jetzt schon Freifunk nutzen kannst.
     url: /map/
     link: Zur Karte
-  - title: Technik
+  - title: Anleitungen
     icon: wrench
-    text: Freifunk kann man selbst machen. Unter "Technik" erfährst du, wie du deinen eigenen Freifunk-Router herstellen kannst.
+    text: Freifunk kann man selbst machen. Hier erfährst du, wie du deinen eigenen Freifunk-Router herstellen kannst.
+    url: /anleitungen/
+    link: Zu den Anleitungen
   - title: Community
     icon: people-fill
     text: Wer sind wir und wie ist alles entstanden? Der Freifunk Vogtland ist dezentral organisiert, hier erfährst du mehr darüber.

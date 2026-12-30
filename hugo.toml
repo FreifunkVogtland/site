@@ -64,149 +64,136 @@ url = "https://linevast.de"
 image = "/wordpress/wp-content/uploads/2018/03/logo_new_blau6.png.pagespeed.ce_.g96OALBbd3.png"
 
 [[menus.main]]
-name = "Home"
-url = "/"
+name = "Über Freifunk"
+identifier = "ueber-freifunk"
 weight = 10
-identifier = "home"
-
-[[menus.main]]
-name = "Was ist Freifunk"
-weight = 20
-identifier = "was-ist-freifunk"
 
 [[menus.main]]
 name = "Was ist Freifunk?"
 url = "/was-ist-freifunk/"
 weight = 10
-parent = "was-ist-freifunk"
-
-[[menus.main]]
-name = "Freifunk Videos"
-url = "/freifunk-videos/"
-weight = 20
-parent = "was-ist-freifunk"
+parent = "ueber-freifunk"
 
 [[menus.main]]
 name = "Wieso braucht man Freifunk?"
 url = "/wieso-braucht-man-freifunk/"
+weight = 20
+parent = "ueber-freifunk"
+
+[[menus.main]]
+name = "Freifunk Videos"
+url = "/freifunk-videos/"
 weight = 30
-parent = "was-ist-freifunk"
+parent = "ueber-freifunk"
+
+[[menus.main]]
+name = "Häufig gestellte Fragen (FAQ)"
+url = "/haeufig-gestellte-fragen_faq/"
+weight = 40
+parent = "ueber-freifunk"
 
 [[menus.main]]
 name = "Tipps zum Umgang mit öffentlichen Netzwerken"
 url = "https://wiki.freifunk.net/Sicherheit"
-weight = 40
-parent = "was-ist-freifunk"
+weight = 50
+parent = "ueber-freifunk"
 
 [[menus.main]]
 name = "Mitmachen"
-weight = 30
-identifier = "mitmachen"
-
-[[menus.main]]
-name = "Wie kann ich mitmachen?"
 url = "/mitmachen/"
-weight = 10
-parent = "mitmachen"
-
-[[menus.main]]
-name = "Partner"
-url = "/partner/"
 weight = 20
-parent = "mitmachen"
 
 [[menus.main]]
-name = "HotSpot Karte"
+name = "Karte"
 url = "/map/"
-weight = 40
-identifier = "hotspot-karte"
-
-[[menus.main]]
-name = "Technik"
-weight = 50
-identifier = "technik"
-
-[[menus.main]]
-name = "Freifunk Vogtland Router Firmware installieren"
-url = "/freifunk-vogtland-router-firmware-einspielen/"
-weight = 10
-parent = "technik"
-
-[[menus.main]]
-name = "Freifunk Vogtland Router konfigurieren"
-url = "/freifunk-vogtland-router-konfigurieren/"
-weight = 20
-parent = "technik"
-
-[[menus.main]]
-name = "Freifunk Router richtig benennen"
-url = "/router-richtig-benennen/"
 weight = 30
-parent = "technik"
 
 [[menus.main]]
-name = "Firmware Download"
-url = "http://firmware.freifunk-vogtland.net/firmware/"
+name = "Anleitungen"
+identifier = "anleitungen"
 weight = 40
-parent = "technik"
+
+[[menus.main]]
+name = "Übersicht"
+url = "/anleitungen/"
+weight = 10
+parent = "anleitungen"
+
+[[menus.main]]
+name = "Router auswählen"
+url = "/welche-router-kann-ich-verwenden/"
+weight = 20
+parent = "anleitungen"
+
+[[menus.main]]
+name = "Firmware installieren"
+url = "/freifunk-vogtland-router-firmware-einspielen/"
+weight = 30
+parent = "anleitungen"
+
+[[menus.main]]
+name = "Router richtig benennen"
+url = "/router-richtig-benennen/"
+weight = 40
+parent = "anleitungen"
+
+[[menus.main]]
+name = "Router konfigurieren"
+url = "/freifunk-vogtland-router-konfigurieren/"
+weight = 50
+parent = "anleitungen"
 
 [[menus.main]]
 name = "Technik Blog"
 url = "/technik-blog/"
-weight = 50
-parent = "technik"
+weight = 70
+parent = "anleitungen"
 
 [[menus.main]]
-name = "Community"
-weight = 60
-identifier = "community"
+name = "Firmware Download"
+url = "http://firmware.freifunk-vogtland.net/firmware/"
+weight = 80
+parent = "anleitungen"
+
+[[menus.main]]
+name = "Freifunk Vogtland Wiki"
+url = "https://wiki.freifunk.net/Freifunk_Vogtland"
+weight = 90
+parent = "anleitungen"
+
+[[menus.main]]
+name = "Über uns"
+identifier = "ueber-uns"
+weight = 50
 
 [[menus.main]]
 name = "Wer ist Freifunk Vogtland?"
 url = "/wer-ist-freifunk-vogtland/"
 weight = 10
-parent = "community"
+parent = "ueber-uns"
+
+[[menus.main]]
+name = "Partner"
+url = "/partner/"
+weight = 20
+parent = "ueber-uns"
 
 [[menus.main]]
 name = "Sponsoren"
 url = "/sponsoren/"
-weight = 20
-parent = "community"
-
-[[menus.main]]
-name = "FAQ"
-weight = 70
-identifier = "faq"
-
-[[menus.main]]
-name = "Häufig gestellte Fragen (FAQ)"
-url = "/haeufig-gestellte-fragen_faq/"
-weight = 10
-parent = "faq"
-
-[[menus.main]]
-name = "Welche Router kann ich verwenden?"
-url = "/welche-router-kann-ich-verwenden/"
-weight = 20
-parent = "faq"
-
-[[menus.main]]
-name = "Freifunk Vogtland Wiki"
-url = "https://wiki.freifunk.net/Freifunk_Vogtland"
 weight = 30
-parent = "faq"
-
-[[menus.main]]
-name = "Kontakt"
-url = "/kontakt/"
-weight = 80
-identifier = "kontakt"
+parent = "ueber-uns"
 
 [[menus.main]]
 name = "Pressematerial zum Download"
 url = "/pressematerial-zum-download/"
-weight = 10
-parent = "kontakt"
+weight = 40
+parent = "ueber-uns"
+
+[[menus.main]]
+name = "Kontakt"
+url = "/kontakt/"
+weight = 60
 
 [[menus.footer]]
 name = "Impressum"

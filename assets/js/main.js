@@ -8,7 +8,7 @@ const closeSubmenus = (except) =>
   submenus.forEach((button) => button !== except && expand(button, false));
 // Closing a submenu of the mobile menu moves the page. When this happens during
 // a tap, the tap hits something else. Only the button may do it there.
-const mobile = matchMedia("(max-width: 66em)");
+const mobile = matchMedia("(max-width: 60em)");
 const closeSubmenusOnDesktop = (except) => mobile.matches || closeSubmenus(except);
 
 const menuToggle = document.querySelector(".menu-toggle");

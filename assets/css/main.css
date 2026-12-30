@@ -77,8 +77,7 @@ iframe.video { aspect-ratio: 16 / 9; }
 .contact altcha-widget { display: block; margin: 1rem 0; }
 .contact button[type="submit"] { background: var(--pink); color: #fff; border: 0; border-radius: 3px; padding: .7rem 1.6rem; font: inherit; font-weight: bold; cursor: pointer; }
 
-/* Wide enough for the last submenu, even with a wide font */
-@media not all and (max-width: 66em) {
+@media not all and (max-width: 60em) {
   #menu { display: flex; flex-wrap: wrap; }
   #menu > li { position: relative; }
   #menu ul { display: none; position: absolute; top: 100%; left: 0; min-width: 240px; background: var(--dark); font-weight: normal; }
@@ -89,14 +88,12 @@ iframe.video { aspect-ratio: 16 / 9; }
     #menu li:hover > ul { display: block; }
   }
 }
-@media (max-width: 66em) {
+@media (max-width: 60em) {
   .menu { position: static; }
   .js .menu-toggle { display: block; width: 100%; }
   .js .menu [aria-expanded="false"] + ul { display: none; }
   #menu .submenu-toggle { width: 100%; }
   #menu ul a { padding-left: 32px; font-weight: normal; }
-}
-@media (max-width: 60em) {
   .columns { grid-template-columns: minmax(0, 1fr); }
   .features { grid-template-columns: 1fr; }
   .hero .video { height: auto; aspect-ratio: 16 / 9; }
