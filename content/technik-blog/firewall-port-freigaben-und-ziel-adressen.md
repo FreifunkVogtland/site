@@ -1,5 +1,6 @@
 ---
 slug: firewall-port-freigaben-und-ziel-adressen
+aliases: [/freifunk-router-an-fritzbox-per-gaeste-lan/]
 title: "Firewall Port-Freigaben und Ziel-Adressen"
 date: 2017-05-04
 lastmod: 2026-12-30

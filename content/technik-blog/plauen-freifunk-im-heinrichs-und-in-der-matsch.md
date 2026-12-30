@@ -2,7 +2,7 @@
 slug: plauen-freifunk-im-heinrichs-und-in-der-matsch
 title: "Plauen – Freifunk im Heinrichs und in der Matsch"
 date: 2017-05-29
-lastmod: 2018-09-16
+lastmod: 2026-12-30
 tag: ["Gaststaette", "Herinichs", "Matsch", "MobilePOS", "Offloader", "Plauen", "POS", "Restaurant", "Ubiquiti UniFi", "VLAN"]
 image: "/wordpress/wp-content/uploads/2017/05/DSC0684.jpg"
 ---
@@ -23,7 +23,7 @@ Die erste Variante beinhaltet die Nutzung und den Ausbau der bestehenden Infrast
 
 ### Variante 2 – Freifunk als offenes (gekapseltes) Gäste-WLAN
 
-Die zweite und gewählte Variante beinhaltet eine Neuinstallation mittels [Ubiquiti Unifi Mesh Routern](http://dl-origin.ubnt.com/datasheets/unifi/UniFi_AC_Mesh_DS.pdf). Die Unifi APs unterstützen Client-Roaming und erzeugen untereinander ein Mesh für das Home-WLAN. Dadurch wird ein stabiles und von Freifunk unabhängiges Home-WLAN für die POS-Anwendungen erzeugt. Freifunk wird als offenes (gekapseltes) Gäste-WLAN mittels VLAN bereitgestellt. Der Aufbau und die Installation folgt dabei der [Anleitung von Christoph Weichert](https://psi.cx/2017/unifi-ff-setup/). Der Uplink wird mittels Offloader am [Gäste LAN Port des DSL Router](/freifunk-router-an-fritzbox-per-gaeste-lan/) realisiert. Da die Ubiquiti Original-Firmware zum Einsatz kam, erweitern die APs leider nicht das Freifunk Mesh. Das Mesh zu anderen Knoten im [Mesh des Vogtland Freifunks](/map/) wird durch einen zusätzlichen Outdoor-Router und aufgespielte Vogtland Freifunk Firmware realisiert.
+Die zweite und gewählte Variante beinhaltet eine Neuinstallation mittels [Ubiquiti Unifi Mesh Routern](http://dl-origin.ubnt.com/datasheets/unifi/UniFi_AC_Mesh_DS.pdf). Die Unifi APs unterstützen Client-Roaming und erzeugen untereinander ein Mesh für das Home-WLAN. Dadurch wird ein stabiles und von Freifunk unabhängiges Home-WLAN für die POS-Anwendungen erzeugt. Freifunk wird als offenes (gekapseltes) Gäste-WLAN mittels VLAN bereitgestellt. Der Aufbau und die Installation folgt dabei der [Anleitung von Christoph Weichert](https://psi.cx/2017/unifi-ff-setup/). Der Uplink wird mittels Offloader am DSL Router realisiert. Da die Ubiquiti Original-Firmware zum Einsatz kam, erweitern die APs leider nicht das Freifunk Mesh. Das Mesh zu anderen Knoten im [Mesh des Vogtland Freifunks](/map/) wird durch einen zusätzlichen Outdoor-Router und aufgespielte Vogtland Freifunk Firmware realisiert.
 
 ### Hardware pro Installation
 
