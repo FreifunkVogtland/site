@@ -20,7 +20,7 @@ Auf unseren Treffen haben wir meist ein paar Router mit dabei, welche wir an Int
 
 Natürlich kannst du auch zu Hause deinen eigenen Freifunkknoten basteln: Ein unterstütztes Router-Modell kannst du innerhalb von zehn Minuten mit unserer Firmware zu einem Freifunkknoten umrüsten. Wenn du dabei Probleme hast, kannst du natürlich gerne auch mit deinem Router auf eines unserer Treffen kommen oder uns eine E-Mail schreiben. Wir helfen dir gerne dabei.
 
-Unsere Firmware findest du für alle unterstützten Router unter <http://firmware.freifunk-vogtland.net/firmware/>. Die Freifunk Firmware basiert auf der Open Source Router Firmware OpenWRT. Die Anleitung zum installieren der Firmware ist für jeden Router individuell. Genauere Informationen, wie du die Firmware auf deinem Router installierst, findest du im [Freifunk Wiki](https://wiki.freifunk.net/Freifunk_Firmware_Gluon/Installieren).
+Unsere [Anleitungen](/anleitungen/) führen dich Schritt für Schritt von der Auswahl des Routers bis zur fertigen Konfiguration.
 
 ## Mailingliste
 
