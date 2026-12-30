@@ -2,7 +2,7 @@
 slug: freifunk-router-an-fritzbox-per-gaeste-lan
 title: "Freifunk-Router an Fritzbox per Gäste-LAN"
 date: 2017-02-15T18:47:42+01:00
-lastmod: 2019-02-03
+lastmod: 2026-12-30
 tag: ["Bandbreite", "FritzBox", "Gastzugang"]
 image: "/wordpress/wp-content/uploads/2017/02/csm_AVM_FRITZBox_4020_und_7490_3709ebdcf6.jpg"
 ---
@@ -26,15 +26,7 @@ Wenn man eine aktuellen FritzBox mit 4 LAN-Ports besitzt, ist es möglich, die B
 - Filterliste „alles außer Surfen und Mailen“ bearbeiten (Stift-Symbol)  
   [![Filterliste bearbeiten](/wordpress/wp-content/uploads/2017/02/Bildschirmfoto-2018-06-17-um-00.05.13-1024x88.png)](/wordpress/wp-content/uploads/2017/02/Bildschirmfoto-2018-06-17-um-00.05.13.png)
 
-- Folgende Einstellungen wie in dem Bild unten übernehmen  
-
-  |                             |                 |                         |
-  |-----------------------------|-----------------|-------------------------|
-  | Host                        | Port            | Grund                   |
-  | vpnXX.freifunk-vogtland.net | udp/10000–10099 | Für fastd               |
-  | vpnXX.freifunk-vogtland.net | udp/11000–11099 | Für tunneldigger/L2TPv3 |
-  | \*                          | udp/53          |                         |
-
+- Folgende Einstellungen wie in dem Bild unten übernehmen. Benötigt werden die udp-Ports aus dem Artikel [Firewall Port-Freigaben und Ziel-Adressen](/firewall-port-freigaben-und-ziel-adressen/).  
   [![Netzwerkanwendung mit den Freifunk-Ports](/wordpress/wp-content/uploads/2017/02/Bildschirmfoto-2018-06-17-um-00.08.50-300x172.png)](/wordpress/wp-content/uploads/2017/02/Bildschirmfoto-2018-06-17-um-00.08.50.png)
 
 - Änderungen an der Liste speichern
