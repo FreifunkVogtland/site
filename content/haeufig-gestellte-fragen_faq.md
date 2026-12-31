@@ -6,54 +6,103 @@ lastmod: 2026-12-30
 
 ## Ist WLAN-Strahlung gefährlich?
 
-Anders, als z.B. Sendemasten für Mobilfunk (Handynetze), die mit Leistungen von 1 bis 2 Watt senden dürfen, beträgt die maximale Sendeleistung für WLAN nicht mehr als 0,1 Watt. Dies entspricht etwa der Lichtleistung einer normalen Fahrradglühbirne.  
-WLAN darf daher auch völlig lizenzfrei, von jedem, überall verwendet werden und ist mittlerweile auch in fast allen Haushalten und quasi jedem Computer und Smartphone anzutreffen.  
-Die von Freifunk verwendete Technik sind handelsübliche WLAN-Geräte mit angepasster Software. Nicht nur Hochfrequenzexperten, sondern auch das Bundesamt für Strahlenschutz (BfS) hält diese Technik für [unbedenklich](https://www.bfs.de/DE/themen/emf/hff/quellen/kabellos/kabellos_node.html).
+Anders, als z.B. Sendemasten für Mobilfunk (Handynetze), die mit Leistungen von
+1 bis 2 Watt senden dürfen, beträgt die maximale Sendeleistung für WLAN nicht
+mehr als 0,1 Watt. Dies entspricht etwa der Lichtleistung einer normalen
+Fahrradglühbirne.  
+WLAN darf daher auch völlig lizenzfrei, von jedem, überall verwendet werden und
+ist mittlerweile auch in fast allen Haushalten und quasi jedem Computer und
+Smartphone anzutreffen.  
+Die von Freifunk verwendete Technik sind handelsübliche WLAN-Geräte mit
+angepasster Software. Nicht nur Hochfrequenzexperten, sondern auch das Bundesamt
+für Strahlenschutz (BfS) hält diese Technik für
+[unbedenklich](https://www.bfs.de/DE/themen/emf/hff/quellen/kabellos/kabellos_node.html).
 
 ## Ist das wirklich rechtssicher?
 
-Ja. Früher konnte der Betreiber eines offenen WLANs für Rechtsverletzungen seiner Gäste haftbar gemacht werden (Störerhaftung). Seit einer Gesetzesänderung im Herbst 2017 ist das grundsätzlich nicht mehr so. Heute steht das in [§ 7 Abs. 3 des Digitale-Dienste-Gesetzes](https://www.gesetze-im-internet.de/ddg/__7.html).
+Ja. Früher konnte der Betreiber eines offenen WLANs für Rechtsverletzungen
+seiner Gäste haftbar gemacht werden (Störerhaftung). Seit einer Gesetzesänderung
+im Herbst 2017 ist das grundsätzlich nicht mehr so. Heute steht das in [§ 7 Abs.
+3 des
+Digitale-Dienste-Gesetzes](https://www.gesetze-im-internet.de/ddg/__7.html).
 
-Außerdem leitet dein Freifunk-Router die Daten der Nutzer durch einen [VPN](https://de.wikipedia.org/wiki/Virtual_Private_Network)-Tunnel zu unseren Servern. Von dort gehen sie über [Freifunk Rheinland e.V.](https://www.freifunk-rheinland.net/) ins Internet. Im Internet ist deshalb eine IP-Adresse von Freifunk Rheinland sichtbar und nicht die Adresse deines Anschlusses. Freifunk Rheinland ist selbst als Internetanbieter bei der Bundesnetzagentur registriert (Reg-Nr. 15/130).
+Außerdem leitet dein Freifunk-Router die Daten der Nutzer durch einen
+[VPN](https://de.wikipedia.org/wiki/Virtual_Private_Network)-Tunnel zu unseren
+Servern. Von dort gehen sie über [Freifunk Rheinland
+e.V.](https://www.freifunk-rheinland.net/) ins Internet. Im Internet ist deshalb
+eine IP-Adresse von Freifunk Rheinland sichtbar und nicht die Adresse deines
+Anschlusses. Freifunk Rheinland ist selbst als Internetanbieter bei der
+Bundesnetzagentur registriert (Reg-Nr. 15/130).
 
-Weitere Informationen findest du im [Freifunk Wiki](https://wiki.freifunk.net/FAQ_Rechtliches) und bei der [Anwaltskanzlei Feuerhake](https://www.anwaltskanzlei-feuerhake.de/freifunk).
+Weitere Informationen findest du im [Freifunk
+Wiki](https://wiki.freifunk.net/FAQ_Rechtliches) und bei der [Anwaltskanzlei
+Feuerhake](https://www.anwaltskanzlei-feuerhake.de/freifunk).
 
 ## Was ist ein Knoten?
 
-Knoten ist gleichbedeutend mit Router, Accesspoint oder Zugangspunkt. Sie werden von Privatpersonen oder Firmen betrieben und bieten Dir und Anderen Zugang zu unserem Freifunknetzwerk.
+Knoten ist gleichbedeutend mit Router, Accesspoint oder Zugangspunkt. Sie werden
+von Privatpersonen oder Firmen betrieben und bieten Dir und Anderen Zugang zu
+unserem Freifunknetzwerk.
 
 ## Darf ich Freifunk einfach so benutzen?
 
-Ja, Du darfst Freifunk ohne zu bezahlen und schlechtes Gewissen nutzen! Und wenn Du doch eins bekommst, mach mit, indem Du selbst einen Knoten aufstellst. 😉
+Ja, Du darfst Freifunk ohne zu bezahlen und schlechtes Gewissen nutzen! Und wenn
+Du doch eins bekommst, mach mit, indem Du selbst einen Knoten aufstellst. 😉
 
 ## Was kostet Freifunk?
 
-Wenn Du Freifunk nur auf einem WLAN-fähigen Gerät nutzen möchtest, dann fallen keine Kosten für Dich an. Falls Du selbst einen Freifunk-Zugang anbieten möchtest benötigst Du neben Deinem eigenen Internetanschluss einen passenden Router. Welchen wir empfehlen und was er kostet, steht unter [Welche Router kann ich verwenden?](/welche-router-kann-ich-verwenden/). Die jährlichen Stromkosten für das Betreiben des Routers belaufen sich auf etwa 5-10 Euro, weitere Kosten fallen nicht an.
+Wenn Du Freifunk nur auf einem WLAN-fähigen Gerät nutzen möchtest, dann fallen
+keine Kosten für Dich an. Falls Du selbst einen Freifunk-Zugang anbieten
+möchtest benötigst Du neben Deinem eigenen Internetanschluss einen passenden
+Router. Welchen wir empfehlen und was er kostet, steht unter [Welche Router kann
+ich verwenden?](/welche-router-kann-ich-verwenden/). Die jährlichen Stromkosten
+für das Betreiben des Routers belaufen sich auf etwa 5-10 Euro, weitere Kosten
+fallen nicht an.
 
 ## Ich habe keine Ahnung von Technik. Kann ich dennoch einen Zugangspunkt betreiben?
 
-Die kurze Antwort ist: Ja, Du kannst! Auch wenn Du absolut keine Ahnung von Technik hast, aber dennoch einen Router betreiben möchtest, kannst Du über uns einen vorbereiteten Router bekommen, den Du nur noch am Stromnetz (und gegebenenfalls an deinem Router) anschließen musst. Ein derart vorbereiteter Router sollte „einfach so“ (out of the box) funktionieren. Weiter Informationen findest du unter: [Wie kann ich mitmachen?](/mitmachen/)
+Die kurze Antwort ist: Ja, Du kannst! Auch wenn Du absolut keine Ahnung von
+Technik hast, aber dennoch einen Router betreiben möchtest, kannst Du über uns
+einen vorbereiteten Router bekommen, den Du nur noch am Stromnetz (und
+gegebenenfalls an deinem Router) anschließen musst. Ein derart vorbereiteter
+Router sollte „einfach so“ (out of the box) funktionieren. Weiter Informationen
+findest du unter: [Wie kann ich mitmachen?](/mitmachen/)
 
 ## Verliere ich nicht die Garantie, wenn ich die Software des Gerätes ändere?
 
-Nein. TP-Link, die Firma, mit deren WLAN-Routern wir unser Netz aufspannen, unterstützt explizit das Aufspielen und Betreiben alternativer Firmware, ohne dass dadurch ein Verlust der Garantie eintritt.
+Nein. TP-Link, die Firma, mit deren WLAN-Routern wir unser Netz aufspannen,
+unterstützt explizit das Aufspielen und Betreiben alternativer Firmware, ohne
+dass dadurch ein Verlust der Garantie eintritt.
 
 ## Lässt sich die original Firmware wieder einspielen?
 
-Ja! Ein bereits in einen Freifunk-Knoten umgewandeltes Gerät kann jederzeit wieder mit der original Hersteller-Firmware geflasht (bespielt) werden und entspricht damit wieder dem Original.
+Ja! Ein bereits in einen Freifunk-Knoten umgewandeltes Gerät kann jederzeit
+wieder mit der original Hersteller-Firmware geflasht (bespielt) werden und
+entspricht damit wieder dem Original.
 
 ## Wie schnell ist mein Zugang im Freifunk?
 
-Innerhalb des Funknetzes hängt die Geschwindigkeit stark von der Qualität der Verbindung ab und über wie viele Knoten sie geht. Die Geschwindigkeit der Knoten ins kabelgebundene Netz (z.B. Internet) wird jedoch maßgeblich durch die Prozessor-Leistung der Router begrenzt. Denn die müssen den VPN-Tunnel ver- & entschlüsseln, was viel Rechenleistung benötigt. Gemessene Richtwerte pro Modell findest Du unter [Freifunk Altdorf](https://wiki.tecff.de/router-vpn-speed).
+Innerhalb des Funknetzes hängt die Geschwindigkeit stark von der Qualität der
+Verbindung ab und über wie viele Knoten sie geht. Die Geschwindigkeit der Knoten
+ins kabelgebundene Netz (z.B. Internet) wird jedoch maßgeblich durch die
+Prozessor-Leistung der Router begrenzt. Denn die müssen den VPN-Tunnel ver- &
+entschlüsseln, was viel Rechenleistung benötigt. Gemessene Richtwerte pro Modell
+findest Du unter [Freifunk Altdorf](https://wiki.tecff.de/router-vpn-speed).
 
 ## Zugriff auf den aktuellen Knoten über die Next-Node Adresse
 
-In unserem Freifunk-Netz existiert ein spezieller Domainname *nextnode.ffv*, über die man jederzeit auf den Knoten zugreifen kann, mit dem man derzeit per WLAN oder LAN verbunden ist.  
-Um also die Statusseite des aktuellen Knoten anzuzeigen, kann im Browser auf eine der folgenden Adressen zugegriffen werden:
+In unserem Freifunk-Netz existiert ein spezieller Domainname *nextnode.ffv*,
+über die man jederzeit auf den Knoten zugreifen kann, mit dem man derzeit per
+WLAN oder LAN verbunden ist.  
+Um also die Statusseite des aktuellen Knoten anzuzeigen, kann im Browser auf
+eine der folgenden Adressen zugegriffen werden:
 
 <http://nextnode.ffv/>
 
-*Hinweis: Der Zugriff erfolgt auf den Knoten, mit dem der zugreifende Rechner zum Zeitpunkt des Zugriffs verbunden ist. Falls mehrere Knoten in der Nähe sind, muss dies nicht zwangsläufig der Knoten sein, den ihr eigentlich erreichen wolltet.*
+*Hinweis: Der Zugriff erfolgt auf den Knoten, mit dem der zugreifende Rechner
+zum Zeitpunkt des Zugriffs verbunden ist. Falls mehrere Knoten in der Nähe sind,
+muss dies nicht zwangsläufig der Knoten sein, den ihr eigentlich erreichen
+wolltet.*
 
 ## Kann ich meinen Router per Kommando-Zeile konfigurieren?
 
@@ -64,6 +113,8 @@ Ja, das geht. Eine Liste aller Befehle sowie die Anleitung dazu findet ihr hier:
 
 ## Weblinks
 
-- [Häufige Fragen › freifunk.net](https://freifunk.net/worum-geht-es/haufige-fragen/)
+- [Häufige Fragen ›
+  freifunk.net](https://freifunk.net/worum-geht-es/haufige-fragen/)
 - [Kategorie:FAQ – wiki.freifunk.net](https://wiki.freifunk.net/Kategorie:FAQ)
-- [Frequently Asked Questions — Gluon documentation](https://gluon.readthedocs.io/en/latest/user/faq.html)
+- [Frequently Asked Questions — Gluon
+  documentation](https://gluon.readthedocs.io/en/latest/user/faq.html)

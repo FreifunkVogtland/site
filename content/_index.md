@@ -43,14 +43,24 @@ features:
 
 ### Freifunk verbindet! Jeder kann ein Freifunker sein.
 
-Freifunk steht für freie Kommunikation in digitalen Datennetzen. Wir verstehen frei als öffentlich zugänglich, nicht kommerziell, im Besitz der Gemeinschaft und unzensiert.
+Freifunk steht für freie Kommunikation in digitalen Datennetzen. Wir verstehen
+frei als öffentlich zugänglich, nicht kommerziell, im Besitz der Gemeinschaft
+und unzensiert.
 
-Die Ziele von Freifunk Vogtland sind die Vernetzung des gesamten [VOGTLAND](https://www.facebook.com/UrlaubimVogtland/)s zur Steigerung der Lebensqualität und zur Verbesserung der Attraktivität.
+Die Ziele von Freifunk Vogtland sind die Vernetzung des gesamten
+[VOGTLAND](https://www.facebook.com/UrlaubimVogtland/)s zur Steigerung der
+Lebensqualität und zur Verbesserung der Attraktivität.
 
-Freifunk ist völlig kostenlos und wird durch Spenden finanziert. Mit Freifunk können auch Laden- und Gaststättenbesitzer ihren Kunden und Gästen ohne großen finanziellen Aufwand und [rechtlich abgesichert](/haeufig-gestellte-fragen_faq/#ist-das-wirklich-rechtssicher) einen echten Mehrwert bieten.
+Freifunk ist völlig kostenlos und wird durch Spenden finanziert. Mit Freifunk
+können auch Laden- und Gaststättenbesitzer ihren Kunden und Gästen ohne großen
+finanziellen Aufwand und [rechtlich
+abgesichert](/haeufig-gestellte-fragen_faq/#ist-das-wirklich-rechtssicher) einen
+echten Mehrwert bieten.
 
 ---
 
 ### Wie kann ich Freifunk benutzen?
 
-Das geht ganz einfach – und ohne Passwort, ohne Registrierung und natürlich auch ohne Kosten. In den WLAN-Einstellungen einfach das folgende Netzwerk (SSID) wählen: **vogtland.freifunk.net**
+Das geht ganz einfach – und ohne Passwort, ohne Registrierung und natürlich auch
+ohne Kosten. In den WLAN-Einstellungen einfach das folgende Netzwerk (SSID)
+wählen: **vogtland.freifunk.net**

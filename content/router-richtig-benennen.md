@@ -4,9 +4,13 @@ date: 2016-08-27
 lastmod: 2018-08-23
 ---
 
-Damit wir den Überblick behalten, wo ein Freifunk Router installiert ist, vergeben wir jedem Router einen Namen. Der Name enthält ein Kürzel für den Ort, eine Kurzform der Anschrift mit Hausnummer und wenn benötigt, die Ausrichtung oder die Lokalität.
+Damit wir den Überblick behalten, wo ein Freifunk Router installiert ist,
+vergeben wir jedem Router einen Namen. Der Name enthält ein Kürzel für den Ort,
+eine Kurzform der Anschrift mit Hausnummer und wenn benötigt, die Ausrichtung
+oder die Lokalität.
 
-Am Beispiel des Routers an der Krausenstraße in Plauen, wird folgendes verwendet:
+Am Beispiel des Routers an der Krausenstraße in Plauen, wird folgendes
+verwendet:
 
 **PL-Krausen20-DG**
 
@@ -14,7 +18,8 @@ Am Beispiel des Routers an der Krausenstraße in Plauen, wird folgendes verwende
 - **Krausen20** = Krausenstr. 20
 - **DG** = Dachgeschoss (Optional)
 
-Schaut auch auf der Karte die bereits vorhandenen Router an, wie diese benannt sind. 😉
+Schaut auch auf der Karte die bereits vorhandenen Router an, wie diese benannt
+sind. 😉
 
 ### Stadtkürzel
 

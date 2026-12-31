@@ -4,7 +4,8 @@ layout: single
 outputs: [html]
 ---
 
-Du hast Fragen, Anregungen oder Wünsche rund um das Thema Freifunk? Dann kannst du hier mit uns in Kontakt treten.
+Du hast Fragen, Anregungen oder Wünsche rund um das Thema Freifunk? Dann kannst
+du hier mit uns in Kontakt treten.
 
 ## E-Mail
 
@@ -18,7 +19,8 @@ Du hast Fragen, Anregungen oder Wünsche rund um das Thema Freifunk? Dann kannst
 
 ## Anmeldung E-Mail-Verteiler / News-Liste
 
-[Mailingliste info@freifunk-vogtland.net](/mailman3/postorius/lists/info.freifunk-vogtland.net/)
+[Mailingliste
+info@freifunk-vogtland.net](/mailman3/postorius/lists/info.freifunk-vogtland.net/)
 
 ## IRC
 
