@@ -1,12 +1,12 @@
 ---
 title: "Datenschutzerklärung"
 date: 2016-12-28
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 ---
 
 ### Geltungsbereich
 
-Diese Datenschutzerklärung soll die Nutzer dieser Website gemäß europäschischer Datenschutzgrundverordnung (DSGVO) über die Art, den Umfang und den Zweck der Erhebung und Verwendung personenbezogener Daten durch den Websitebetreiber Freifunk Vogtland informieren.  
+Diese Datenschutzerklärung soll die Nutzer dieser Website gemäß europäischer Datenschutzgrundverordnung (DSGVO) über die Art, den Umfang und den Zweck der Erhebung und Verwendung personenbezogener Daten durch den Websitebetreiber Freifunk Vogtland informieren.  
 Der Websitebetreiber nimmt Ihren Datenschutz sehr ernst und behandelt Ihre personenbezogenen Daten vertraulich und entsprechend der gesetzlichen Vorschriften.  
 Bedenken Sie, dass die Datenübertragung im Internet grundsätzlich mit Sicherheitslücken bedacht sein kann. Ein vollumfänglicher Schutz vor dem Zugriff durch Fremde ist nicht realisierbar.
 
