@@ -1,7 +1,7 @@
 ---
 title: "Partner"
 date: 2016-06-03
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 ---
 
 Hier verlinken wir Partner, die uns unterstützen.
@@ -9,7 +9,7 @@ Hier verlinken wir Partner, die uns unterstützen.
 ### Plauen
 
 - [GK Software AG](https://www.gk-software.com)
-- [Hackspace at the end of the Universe](http://www.hateotu.de/)
+- [Hackspace at the end of the Universe](https://www.hateotu.de/)
 - [Open Mesh.org](https://www.open-mesh.org)
 - [Pho Saigon](https://www.facebook.com/phosaigonplauen)
 - [Hotel Garni, Am Klostermarkt, Plauen](http://www.hotel-am-klostermarkt.de/)
@@ -18,7 +18,7 @@ Hier verlinken wir Partner, die uns unterstützen.
 - [multimediahahn](http://www.multimediahahn.de)
 - Weisbachsches Haus in Plauen
 - [Terre](https://www.terre.de/)
-- [Aanders Werbeagentur](http://www.aanders.de/)
+- [Aanders Werbeagentur](https://www.aanders.de/)
 - [Neue Küche](https://www.neue-kueche-plauen.de/)
 - [Stadt Plauen](https://www.plauen.de/)
 - [Stadtwerke Strom Plauen](https://www.stadtwerke-strom-plauen.de)
@@ -26,7 +26,7 @@ Hier verlinken wir Partner, die uns unterstützen.
 
 ### Auerbach
 
-- [Restaurant Sirtaki](http://www.sirtaki-auerbach.de/)
+- [Restaurant Sirtaki](https://www.sirtaki-auerbach.de/)
 
 ### Treuen
 
@@ -35,4 +35,4 @@ Hier verlinken wir Partner, die uns unterstützen.
 ### Reichenbach
 
 - [Lennartz Augenoptik](https://lennartz-augenoptik.de/)
-- [Linke Reichenbach](http://www.dielinke-vogtland.de/)
+- [Linke Reichenbach](https://www.dielinke-vogtland.de/)

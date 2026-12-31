@@ -2,7 +2,7 @@
 title: "Was ist Freifunk?"
 aliases: [/wieso-braucht-man-freifunk/]
 date: 2016-05-12
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 ---
 
 Die Vision von Freifunk ist die Verbreitung freier Netzwerke, die Demokratisierung der Kommunikationsmedien und die Förderung lokaler Sozialstrukturen. Durch die Vernetzung ganzer Stadtteile wollen wir der digitalen Spaltung entgegenwirken und freie unabhängige Netzwerkstrukturen aufbauen. Konkret hat sich Freifunk zum Ziel gesetzt, offene WLAN-Netze einzurichten und diese miteinander zu verbinden. Dies ermöglicht einen freien Datenverkehr “durch die Luft” in der ganze Stadt innerhalb des Freifunk-Netzes. Freifunk ist somit eine offene nicht-kommerzielle hierarchielose Initiative für freie Funknetzwerke.
@@ -21,7 +21,7 @@ Die Informations- und Kommunikationsfreiheit im Internet wird zunehmend eingesch
 
 ![Schema eines vermaschten Funknetzes mit Internetzugang](/wordpress/wp-content/uploads/2016/05/adhoc_netz_wikipedia.png)
 
-Die Grundlage von Freifunk bildet ein sogenanntes [Mesh](http://de.wikipedia.org/wiki/Vermaschtes_Netz)-Netzwerk. Alle WLAN-Router im Freifunk-Netz kommunizieren direkt miteinander und bilden ein eigenes Funknetzwerk in der Stadt. Das Freifunk-Netz ist mit dem Internet verbunden und so haben alle Menschen im Freifunk Netz auch direkten Zugriff auf das globale Netz.
+Die Grundlage von Freifunk bildet ein sogenanntes [Mesh](https://de.wikipedia.org/wiki/Vermaschtes_Netz)-Netzwerk. Alle WLAN-Router im Freifunk-Netz kommunizieren direkt miteinander und bilden ein eigenes Funknetzwerk in der Stadt. Das Freifunk-Netz ist mit dem Internet verbunden und so haben alle Menschen im Freifunk Netz auch direkten Zugriff auf das globale Netz.
 
 ### SSID's von Freifunk Vogtland
 

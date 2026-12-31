@@ -51,11 +51,11 @@ url = "mailto:kontakt@freifunk-vogtland.net"
 
 [[params.partners]]
 name = "Vogtland Tourismus"
-url = "http://www.vogtland-tourismus.de/"
+url = "https://www.vogtland-tourismus.de/"
 image = "/wordpress/wp-content/uploads/2017/02/logo-vogtland-tourismus.png"
 [[params.partners]]
 name = "Dachverband Stadtmarketing Plauen e.V."
-url = "http://www.stadtmarketing-plauen.de/"
+url = "https://www.stadtmarketing-plauen.de/"
 image = "/wordpress/wp-content/uploads/2017/02/dachverband-stadtmarketing-pl.png"
 text = "Wir sind Mitglied im Dachverband Stadtmarketing Plauen e.V."
 [[params.partners]]
@@ -151,7 +151,7 @@ parent = "anleitungen"
 
 [[menus.main]]
 name = "Firmware Download"
-url = "http://firmware.freifunk-vogtland.net/firmware/"
+url = "https://firmware.freifunk-vogtland.net/firmware/"
 weight = 80
 parent = "anleitungen"
 
